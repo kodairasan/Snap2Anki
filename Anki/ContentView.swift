@@ -12,7 +12,7 @@ struct ContentView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text("Anki MenuBar Capture")
+            Text("Snap2Anki")
                 .font(.title2.bold())
             Text("このアプリはメニューバー常駐です。メニューバーのアイコンから Start Capture を実行してください。")
                 .foregroundStyle(.secondary)

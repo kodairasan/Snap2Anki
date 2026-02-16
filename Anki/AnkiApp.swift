@@ -8,11 +8,11 @@
 import SwiftUI
 
 @main
-struct AnkiApp: App {
+struct Snap2AnkiApp: App {
     @StateObject private var env = AppEnvironment()
 
     var body: some Scene {
-        MenuBarExtra("Anki Capture", systemImage: "rectangle.stack.badge.plus") {
+        MenuBarExtra("Snap2Anki", systemImage: "rectangle.stack.badge.plus") {
             MenuBarMenuView(
                 pipeline: env.pipeline,
                 settingsStore: env.settingsStore
